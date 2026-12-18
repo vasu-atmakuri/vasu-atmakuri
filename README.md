@@ -10,7 +10,7 @@ V. Atmakuri and S. Kidambi. IEEE International Conference on Semantic Computing 
 
 **Retrieval or Exact Computation? Local Language Models for Question Answering over System Logs**
 
-IEEE ICAAIC 2027, accepted, to appear. [Code and data](https://github.com/vasu-atmakuri/agentic_rag_log_analysis_heterogeneous_logs)
+V. Atmakuri. IEEE ICAAIC 2027, accepted, to appear. [Code and data](https://github.com/vasu-atmakuri/agentic_rag_log_analysis_heterogeneous_logs) [Accepted version](https://vasu-atmakuri.github.io/papers/retrieval-or-exact-computation.html)
 
 **Beyond the Hazard Class: Measuring and Predicting Medicaid Dispensing Loss After FDA Drug Recalls**
 
@@ -21,6 +21,8 @@ S. Kidambi and V. Atmakuri. CSCI 2026, Springer Nature proceedings, accepted, to
 IEEE CHIuXiD 2026, presented.
 
 ## Find me
+
+Website: [vasu-atmakuri.github.io](https://vasu-atmakuri.github.io)
 
 ORCID: [0009-0007-5955-2466](https://orcid.org/0009-0007-5955-2466)
 
