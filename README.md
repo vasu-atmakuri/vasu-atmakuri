@@ -24,11 +24,11 @@ V. Atmakuri. IEEE CHIuXiD 2026, presented, to appear. [Paper page](https://vasu-
 
 **When Does Learned Pooling Fail at Relational Joins? Empirical Scaling, Architectural Mechanisms, and Benchmark Limits**
 
-V. Atmakuri. Preprint, 2026, under review. [Paper page](https://vasu-atmakuri.github.io/papers/learned-pooling-relational-joins.html) · [PDF](https://vasu-atmakuri.github.io/papers/Atmakuri_2026_Learned_Pooling_Relational_Joins_preprint.pdf)
+V. Atmakuri. Preprint, 2026, under review. [Paper page](https://vasu-atmakuri.github.io/papers/learned-pooling-relational-joins.html) · [PDF](https://vasu-atmakuri.github.io/papers/Atmakuri_2026_Learned_Pooling_Relational_Joins_preprint.pdf) · [DOI: 10.13140/RG.2.2.13665.13920](https://doi.org/10.13140/RG.2.2.13665.13920)
 
 **One market, many names: entity resolution and measurement error in US Medicaid drug markets**
 
-V. Atmakuri and S. Kidambi. Preprint, 2026, under review. [Paper page](https://vasu-atmakuri.github.io/papers/one-market-many-names.html) · [PDF](https://vasu-atmakuri.github.io/papers/Atmakuri_Kidambi_2026_One_Market_Many_Names_preprint.pdf) · [Code and data](https://github.com/vasu-atmakuri/pharmaceutical_supply_disruption_research)
+V. Atmakuri and S. Kidambi. Preprint, 2026, under review. [Paper page](https://vasu-atmakuri.github.io/papers/one-market-many-names.html) · [PDF](https://vasu-atmakuri.github.io/papers/Atmakuri_Kidambi_2026_One_Market_Many_Names_preprint.pdf) · [DOI: 10.13140/RG.2.2.20385.85609](https://doi.org/10.13140/RG.2.2.20385.85609) · [Code and data](https://github.com/vasu-atmakuri/pharmaceutical_supply_disruption_research)
 
 ## Find me
 
